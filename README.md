@@ -1,6 +1,6 @@
 # [⬇ Скачать «Покорми рыбу» (APK)](https://github.com/mikesokotun/aqua-drop/releases/latest/download/Aqua-Drop.apk)
 
-Откройте скачанный файл на телефоне с Android, чтобы установить игру. Текущая версия: **1.2.2**.
+Откройте скачанный файл на телефоне с Android, чтобы установить игру. Текущая версия: **1.2.3**.
 
 <img src="Aqua-Drop-Android.png" alt="«Покорми рыбу» на Android" width="300">
 
