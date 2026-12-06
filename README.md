@@ -1,6 +1,6 @@
 # [⬇ Скачать Aqua Drop (APK)](https://github.com/mikesokotun/aqua-drop/releases/latest/download/Aqua-Drop.apk)
 
-Откройте скачанный файл на телефоне с Android, чтобы установить игру. Текущая версия: **1.0.0**.
+Откройте скачанный файл на телефоне с Android, чтобы установить игру. Текущая версия: **1.0.1**.
 
 <img src="Aqua-Drop-Android.png" alt="Aqua Drop на Android" width="300">
 
