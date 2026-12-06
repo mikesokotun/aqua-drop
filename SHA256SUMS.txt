@@ -1,2 +1,2 @@
-bdef64233b8c41b8a7a92ab2c44e7667aa0fe6e3cebc67e144c385abb0337a6d  Aqua-Drop-1.2.1.apk
-bdef64233b8c41b8a7a92ab2c44e7667aa0fe6e3cebc67e144c385abb0337a6d  Aqua-Drop.apk
+eab87d33cc71c0ae9ca6b84d90c39d0150be0ecaba27ae367d88ffae675b55f5  Aqua-Drop-1.2.2.apk
+eab87d33cc71c0ae9ca6b84d90c39d0150be0ecaba27ae367d88ffae675b55f5  Aqua-Drop.apk
